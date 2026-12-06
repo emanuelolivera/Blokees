@@ -1,0 +1,13 @@
+BLOKEES SAINT SEIYA GALAXY – ANDROID APP
+
+Projeto Android de código-fonte. O APK ainda precisa ser compilado.
+
+COMO GERAR O APK PELO GITHUB:
+1. Crie um repositório no GitHub e envie todos os arquivos desta pasta.
+2. Abra a aba Actions.
+3. Selecione “Build Android APK” e clique em “Run workflow”.
+4. Quando terminar, abra a execução e baixe o artefato “Blokees-Galaxy-Collection-APK”.
+5. Dentro dele estará app-debug.apk, que pode ser instalado em Android (talvez seja necessário permitir instalação desta fonte).
+
+O aplicativo salva as marcações localmente no aparelho (WebView localStorage), sem exigir conta ou internet.
+O projeto usa Android Gradle Plugin 8.7.3, Gradle 8.9 e SDK Android 35.
